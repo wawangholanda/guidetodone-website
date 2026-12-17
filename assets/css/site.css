@@ -139,3 +139,13 @@
  .hero-copy{max-width:760px}
  .hero h1.hero-title{position:relative;z-index:3}
 }
+
+
+/* Force the complete hero headline above the illustration */
+@media(min-width:801px){
+ .hero{isolation:isolate}
+ .hero-art{z-index:0!important}
+ .hero-copy{position:relative;z-index:10!important;isolation:isolate}
+ .hero h1.hero-title{position:relative;z-index:11!important}
+ .hero-title-engineering{position:relative;z-index:12!important}
+}
