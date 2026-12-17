@@ -265,3 +265,12 @@
 @media(max-width:800px){
  .hero-title-solutions{transform:translateX(-.35em)!important}
 }
+
+
+/* Position the letter "t" in Solutions beneath the E in Engineering */
+.hero-title-solutions{
+ transform:translateX(-1.65em)!important;
+}
+@media(max-width:800px){
+ .hero-title-solutions{transform:translateX(-1.35em)!important}
+}
