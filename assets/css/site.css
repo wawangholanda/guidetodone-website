@@ -131,3 +131,11 @@
 
 /* Highlight the hero ampersand in brand yellow */
 .hero-title-amp{color:#ffd43b;background:none;-webkit-text-fill-color:#ffd43b}
+
+
+/* Keep the hero illustration clear of the headline */
+@media(min-width:801px){
+ .hero-art{right:-17%;width:58%;opacity:.28;background-position:right center}
+ .hero-copy{max-width:760px}
+ .hero h1.hero-title{position:relative;z-index:3}
+}
