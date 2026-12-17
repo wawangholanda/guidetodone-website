@@ -159,3 +159,34 @@
  .hero-title-engineering{position:relative!important;z-index:22!important;display:inline-block!important;text-shadow:0 2px 14px rgba(4,17,37,.95),0 0 22px rgba(4,17,37,.9)}
  .hero-art{z-index:1!important;right:-24%!important;width:54%!important;opacity:.13!important}
 }
+
+
+/* Put Solutions on its own line below Platform Engineering */
+.hero-title-engineering{
+ grid-column:2!important;
+ grid-row:3!important;
+ display:inline-block!important;
+ white-space:nowrap!important;
+ text-shadow:none!important;
+ background:linear-gradient(95deg,#20e4c0 0%,#20c9d5 58%,#48b9ff 100%)!important;
+ -webkit-background-clip:text!important;
+ background-clip:text!important;
+ -webkit-text-fill-color:transparent!important;
+ color:transparent!important;
+}
+.hero-title-solutions{
+ grid-column:1/-1!important;
+ grid-row:4!important;
+ display:block!important;
+ white-space:normal!important;
+ background:linear-gradient(95deg,#20e4c0 0%,#20c9d5 58%,#48b9ff 100%)!important;
+ -webkit-background-clip:text!important;
+ background-clip:text!important;
+ -webkit-text-fill-color:transparent!important;
+ color:transparent!important;
+}
+@media(max-width:800px){
+ .hero-title-engineering{grid-column:1/-1!important;grid-row:3!important}
+ .hero-title-platform{grid-column:1/-1!important;grid-row:4!important}
+ .hero-title-solutions{grid-column:1/-1!important;grid-row:5!important}
+}
