@@ -1,16 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 126" role="img" aria-label="GuideToDone GTD monogram">
-  <defs>
-    <linearGradient id="g" x1="12" y1="24" x2="91" y2="108" gradientUnits="userSpaceOnUse"><stop stop-color="#168BFF"/><stop offset="1" stop-color="#0878F9"/></linearGradient>
-    <linearGradient id="t" x1="98" y1="24" x2="190" y2="108" gradientUnits="userSpaceOnUse"><stop stop-color="#20E4C0"/><stop offset="1" stop-color="#00B9A7"/></linearGradient>
-    <linearGradient id="d" x1="198" y1="24" x2="280" y2="108" gradientUnits="userSpaceOnUse"><stop stop-color="#FFB21C"/><stop offset="1" stop-color="#FF6B32"/></linearGradient>
-  </defs>
-  <!-- G: open geometric form with a roof-like top edge -->
-  <path d="M84 30H48C27 30 14 44 14 65C14 86 28 100 49 100H84V65H55"
-        fill="none" stroke="url(#g)" stroke-width="15" stroke-linecap="square" stroke-linejoin="round"/>
-  <!-- T: wide roof/header and a long central stem -->
-  <path d="M99 30H190M144.5 30V100"
-        fill="none" stroke="url(#t)" stroke-width="15" stroke-linecap="square" stroke-linejoin="round"/>
-  <!-- D: vertical wall and rounded outer body -->
-  <path d="M205 30V100H231C255 100 275 87 275 65C275 43 255 30 231 30H205"
-        fill="none" stroke="url(#d)" stroke-width="15" stroke-linecap="square" stroke-linejoin="round"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 0 300 126" role="img" aria-label="GuideToDone GTD monogram">
+<defs>
+ <linearGradient id="g" x1="12" y1="24" x2="91" y2="108" gradientUnits="userSpaceOnUse"><stop stop-color="#168BFF"/><stop offset="1" stop-color="#0878F9"/></linearGradient>
+ <linearGradient id="t" x1="98" y1="24" x2="190" y2="108" gradientUnits="userSpaceOnUse"><stop stop-color="#20E4C0"/><stop offset="1" stop-color="#00B9A7"/></linearGradient>
+ <linearGradient id="d" x1="198" y1="24" x2="280" y2="108" gradientUnits="userSpaceOnUse"><stop stop-color="#FFB21C"/><stop offset="1" stop-color="#FF6B32"/></linearGradient>
+</defs>
+<g transform="skewX(-8)">
+ <path d="M84 30H48C27 30 14 44 14 65C14 86 28 100 49 100H84V65H55" fill="none" stroke="url(#g)" stroke-width="15" stroke-linecap="square" stroke-linejoin="round"/>
+ <path d="M99 30H190M144.5 30V100" fill="none" stroke="url(#t)" stroke-width="15" stroke-linecap="square" stroke-linejoin="round"/>
+ <path d="M205 30V100H231C255 100 275 87 275 65C275 43 255 30 231 30H205" fill="none" stroke="url(#d)" stroke-width="15" stroke-linecap="square" stroke-linejoin="round"/>
+</g></svg>
