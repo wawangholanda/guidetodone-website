@@ -127,3 +127,7 @@
  .hero h1.hero-title{grid-template-columns:max-content minmax(0,1fr);column-gap:.16em}
  .hero-title-engineering{white-space:normal}
 }
+
+
+/* Highlight the hero ampersand in brand yellow */
+.hero-title-amp{color:#ffd43b;background:none;-webkit-text-fill-color:#ffd43b}
