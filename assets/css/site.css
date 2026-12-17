@@ -222,3 +222,13 @@
   text-align:center!important;
  }
 }
+
+
+/* Shift ampersand and Solutions left to align with the E in Engineering */
+.hero-title-amp{
+ justify-self:start!important;
+}
+.hero-title-solutions{
+ justify-self:start!important;
+ text-align:left!important;
+}
