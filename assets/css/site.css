@@ -49,3 +49,22 @@
 .hero-art img{width:100%;height:auto;max-height:420px;object-fit:contain;filter:drop-shadow(0 16px 30px rgba(0,100,255,.16))}
 @media(max-width:800px){.hero-art{width:min(100%,480px);margin:0 auto}.hero-art img{max-height:360px}}
 @media(max-width:600px){.hero-art{width:100%;margin:0 auto}.hero-art img{max-height:310px}}
+
+/* Hero cloud infrastructure artwork as an atmospheric background */
+.hero{isolation:isolate}
+.hero-art{
+ position:absolute;z-index:0;right:-2%;top:0;bottom:4%;width:66%;height:auto;
+ max-width:850px;margin:0;pointer-events:none;opacity:.78;
+ background-image:url("../images/multi-cloud-platform-illustration.svg");
+ background-repeat:no-repeat;background-position:right center;background-size:contain;
+ filter:saturate(1.08);
+}
+.hero-copy{z-index:2;max-width:650px}
+.hero-platforms{position:relative;z-index:2}
+@media(max-width:800px){
+ .hero-art{right:-10%;top:10%;bottom:auto;width:82%;height:470px;opacity:.34;background-position:center;background-size:contain}
+ .hero-copy{max-width:680px}
+}
+@media(max-width:600px){
+ .hero-art{right:-22%;top:14%;width:112%;height:400px;opacity:.25}
+}
