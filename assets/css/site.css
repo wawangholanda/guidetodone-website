@@ -199,3 +199,26 @@
  justify-self:center!important;
  width:100%!important;
 }
+
+
+/* Align Solutions directly beneath the centered ampersand */
+.hero-title-amp{
+ justify-self:center!important;
+}
+.hero-title-solutions{
+ grid-column:2!important;
+ grid-row:4!important;
+ justify-self:center!important;
+ width:max-content!important;
+ max-width:100%;
+ text-align:center!important;
+}
+@media(max-width:800px){
+ .hero-title-solutions{
+  grid-column:2!important;
+  grid-row:5!important;
+  justify-self:center!important;
+  width:max-content!important;
+  text-align:center!important;
+ }
+}
