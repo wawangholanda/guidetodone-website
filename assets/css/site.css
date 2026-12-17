@@ -43,3 +43,9 @@
  .hero-platforms{font-size:11px;gap:9px 10px}
  .hero-platforms i{height:16px}
 }
+
+/* Simplified cloud + server-rack hero illustration */
+.hero-art{width:min(100%,500px);max-width:500px;height:auto;margin:12px auto 0;justify-self:center;overflow:visible}
+.hero-art img{width:100%;height:auto;max-height:420px;object-fit:contain;filter:drop-shadow(0 16px 30px rgba(0,100,255,.16))}
+@media(max-width:800px){.hero-art{width:min(100%,480px);margin:0 auto}.hero-art img{max-height:360px}}
+@media(max-width:600px){.hero-art{width:100%;margin:0 auto}.hero-art img{max-height:310px}}
