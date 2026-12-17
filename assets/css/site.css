@@ -274,3 +274,25 @@
 @media(max-width:800px){
  .hero-title-solutions{transform:translateX(-1.35em)!important}
 }
+
+
+/* Pixabay cloud-network video background in the hero */
+.hero-art{
+  background-image:none!important;
+  overflow:hidden;
+}
+.hero-background-video{
+  position:absolute;
+  inset:0;
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center;
+  opacity:1;
+  pointer-events:none;
+}
+@media(max-width:800px){
+  .hero-art{overflow:hidden}
+  .hero-background-video{object-position:center}
+}
