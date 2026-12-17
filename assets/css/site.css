@@ -256,3 +256,12 @@
   text-align:left!important;
  }
 }
+
+
+/* Fine-tune Solutions further left to visually line up with the ampersand */
+.hero-title-solutions{
+ transform:translateX(-.45em)!important;
+}
+@media(max-width:800px){
+ .hero-title-solutions{transform:translateX(-.35em)!important}
+}
