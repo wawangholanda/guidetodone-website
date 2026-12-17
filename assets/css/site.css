@@ -149,3 +149,13 @@
  .hero h1.hero-title{position:relative;z-index:11!important}
  .hero-title-engineering{position:relative;z-index:12!important}
 }
+
+
+/* Final hero readability fix: isolate headline layer and move artwork away */
+@media(min-width:801px){
+ .hero-grid{position:relative;z-index:2!important}
+ .hero-copy{position:relative!important;z-index:20!important;isolation:isolate!important;width:100%;max-width:790px!important}
+ .hero h1.hero-title{position:relative!important;z-index:21!important;isolation:isolate!important;max-width:790px!important}
+ .hero-title-engineering{position:relative!important;z-index:22!important;display:inline-block!important;text-shadow:0 2px 14px rgba(4,17,37,.95),0 0 22px rgba(4,17,37,.9)}
+ .hero-art{z-index:1!important;right:-24%!important;width:54%!important;opacity:.13!important}
+}
