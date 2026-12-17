@@ -24,11 +24,7 @@
  <path transform="translate(145 435) scale(.48)" d="M90 145c-26 0-43-16-43-37 0-19 15-34 35-37 7-27 31-44 61-44 29 0 53 19 59 45 20 3 35 19 35 39 0 19-16 34-37 34H90Z"/>
  <path transform="translate(760 345) scale(.42)" d="M90 145c-26 0-43-16-43-37 0-19 15-34 35-37 7-27 31-44 61-44 29 0 53 19 59 45 20 3 35 19 35 39 0 19-16 34-37 34H90Z"/>
 </g>
-<!-- main cloud -->
-<path d="M290 315c-70 0-126-48-126-108 0-55 45-100 106-107 20-80 96-137 188-137 92 0 168 60 185 143 61 9 108 57 108 115 0 56-46 94-109 94H290Z" fill="#0878ff" opacity=".34" filter="url(#blur)"/>
-<path d="M290 298c-70 0-126-48-126-108 0-55 45-100 106-107 20-80 96-137 188-137 92 0 168 60 185 143 61 9 108 57 108 115 0 56-46 94-109 94H290Z" fill="url(#cloud)" fill-opacity=".75" stroke="#a8eaff" stroke-width="4"/>
-<path d="M290 283c-56 0-101-38-101-88 0-44 36-80 83-87 16-64 78-110 152-110 74 0 134 48 148 113 49 7 87 45 87 91 0 48-38 81-87 81H290Z" stroke="#e2fbff" stroke-opacity=".52" stroke-width="2"/>
-<g stroke="#e3fbff" stroke-width="8" stroke-linecap="round"><path d="M390 210v-72m0 0-19 20m19-20 19 20M520 210v-72m0 0-19 20m19-20 19 20M650 210v-72m0 0-19 20m19-20 19 20"/></g>
+<!-- Main cloud removed; surrounding small cloud clusters and infrastructure elements retained. -->
 <!-- compact server racks -->
 <g transform="translate(250 350)">
  <path d="m0 35 95-55 95 55-95 55L0 35Z" fill="#0c3971" stroke="#29baff" stroke-width="3"/>
