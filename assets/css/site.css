@@ -190,3 +190,12 @@
  .hero-title-platform{grid-column:1/-1!important;grid-row:4!important}
  .hero-title-solutions{grid-column:1/-1!important;grid-row:5!important}
 }
+
+
+/* Center the standalone Solutions line */
+.hero-title-solutions{
+ grid-column:1/-1!important;
+ text-align:center!important;
+ justify-self:center!important;
+ width:100%!important;
+}
