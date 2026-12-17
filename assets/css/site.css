@@ -232,3 +232,27 @@
  justify-self:start!important;
  text-align:left!important;
 }
+
+
+/* Match Solutions left edge exactly to the ampersand / Engineering column */
+.hero-title-solutions{
+ grid-column:2!important;
+ grid-row:4!important;
+ justify-self:start!important;
+ align-self:start!important;
+ width:auto!important;
+ max-width:none!important;
+ margin-left:0!important;
+ padding-left:0!important;
+ text-align:left!important;
+ transform:none!important;
+}
+@media(max-width:800px){
+ .hero-title-solutions{
+  grid-column:2!important;
+  grid-row:5!important;
+  justify-self:start!important;
+  width:auto!important;
+  text-align:left!important;
+ }
+}
