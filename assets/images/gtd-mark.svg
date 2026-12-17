@@ -1,10 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 100" role="img" aria-label="GTD">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 126" role="img" aria-label="GuideToDone GTD monogram">
   <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0878ff"/><stop offset="1" stop-color="#00c9df"/></linearGradient>
-    <linearGradient id="t" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00e0a4"/><stop offset="1" stop-color="#00b9a7"/></linearGradient>
-    <linearGradient id="d" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffb21c"/><stop offset="1" stop-color="#ff542f"/></linearGradient>
+    <linearGradient id="g" x1="12" y1="24" x2="91" y2="108" gradientUnits="userSpaceOnUse"><stop stop-color="#168BFF"/><stop offset="1" stop-color="#0878F9"/></linearGradient>
+    <linearGradient id="t" x1="98" y1="24" x2="190" y2="108" gradientUnits="userSpaceOnUse"><stop stop-color="#20E4C0"/><stop offset="1" stop-color="#00B9A7"/></linearGradient>
+    <linearGradient id="d" x1="198" y1="24" x2="280" y2="108" gradientUnits="userSpaceOnUse"><stop stop-color="#FFB21C"/><stop offset="1" stop-color="#FF6B32"/></linearGradient>
   </defs>
-  <path d="M76 18H42C21 18 8 31 8 50s13 32 34 32h34V48H47v16h12v2H42c-10 0-17-6-17-16s7-16 17-16h34z" fill="url(#g)"/>
-  <path d="M83 18h73v17h-27v47h-19V35H83z" fill="url(#t)"/>
-  <path d="M165 18h35c21 0 33 12 33 32s-12 32-33 32h-35zm19 17v30h15c10 0 16-5 16-15s-6-15-16-15z" fill="url(#d)"/>
+  <!-- G: open geometric form with a roof-like top edge -->
+  <path d="M84 30H48C27 30 14 44 14 65C14 86 28 100 49 100H84V65H55"
+        fill="none" stroke="url(#g)" stroke-width="15" stroke-linecap="square" stroke-linejoin="round"/>
+  <!-- T: wide roof/header and a long central stem -->
+  <path d="M99 30H190M144.5 30V100"
+        fill="none" stroke="url(#t)" stroke-width="15" stroke-linecap="square" stroke-linejoin="round"/>
+  <!-- D: vertical wall and rounded outer body -->
+  <path d="M205 30V100H231C255 100 275 87 275 65C275 43 255 30 231 30H205"
+        fill="none" stroke="url(#d)" stroke-width="15" stroke-linecap="square" stroke-linejoin="round"/>
 </svg>
