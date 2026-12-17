@@ -5,7 +5,7 @@
  <linearGradient id="d" x1="198" y1="24" x2="280" y2="108" gradientUnits="userSpaceOnUse"><stop stop-color="#FFB21C"/><stop offset="1" stop-color="#FF6B32"/></linearGradient>
 </defs>
 <g transform="skewX(-8)">
- <path d="M84 30H48C27 30 14 44 14 65C14 86 28 100 49 100H84V65H55" fill="none" stroke="url(#g)" stroke-width="15" stroke-linecap="square" stroke-linejoin="round"/>
- <path d="M99 30H190M144.5 30V100" fill="none" stroke="url(#t)" stroke-width="15" stroke-linecap="square" stroke-linejoin="round"/>
- <path d="M205 30V100H231C255 100 275 87 275 65C275 43 255 30 231 30H205" fill="none" stroke="url(#d)" stroke-width="15" stroke-linecap="square" stroke-linejoin="round"/>
+ <path d="M84 30H48C27 30 14 44 14 65C14 86 28 100 49 100H84V65H55" fill="none" stroke="url(#g)" stroke-width="20" stroke-linecap="square" stroke-linejoin="round"/>
+ <path d="M99 30H190M144.5 30V100" fill="none" stroke="url(#t)" stroke-width="20" stroke-linecap="square" stroke-linejoin="round"/>
+ <path d="M205 30V100H231C255 100 275 87 275 65C275 43 255 30 231 30H205" fill="none" stroke="url(#d)" stroke-width="20" stroke-linecap="square" stroke-linejoin="round"/>
 </g></svg>
