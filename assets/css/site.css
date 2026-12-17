@@ -100,3 +100,30 @@
  .footer-brand .brand-logo{width:58px;height:48px}
  .footer-brand .brand-name{font-size:18px}
 }
+
+
+/* Align the ampersand directly above the E in Engineering */
+.hero h1.hero-title{
+ display:grid;
+ grid-template-columns:max-content minmax(0,1fr);
+ column-gap:.22em;
+ row-gap:0;
+ align-items:end;
+}
+.hero-title-first{grid-column:1/-1}
+.hero-title-amp{grid-column:2;grid-row:2;line-height:.82;margin:0 0 .04em}
+.hero-title-platform{grid-column:1;grid-row:3}
+.hero-title-engineering{grid-column:2;grid-row:3;white-space:nowrap}
+.hero-title span.hero-title-engineering{
+ display:inline;
+ background:linear-gradient(95deg,#20e4c0 0%,#20c9d5 58%,#48b9ff 100%);
+ -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+@media(max-width:800px){
+ .hero h1.hero-title{column-gap:.18em}
+ .hero-title-engineering{white-space:normal}
+}
+@media(max-width:600px){
+ .hero h1.hero-title{grid-template-columns:max-content minmax(0,1fr);column-gap:.16em}
+ .hero-title-engineering{white-space:normal}
+}
