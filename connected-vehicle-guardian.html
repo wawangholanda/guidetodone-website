@@ -81,24 +81,24 @@
           <div class="architecture-connector" aria-hidden="true">→</div>
           <article><span class="architecture-step">02 · MOBILE</span><div class="architecture-symbol">▯</div><h3>Android Application</h3><p>Owner notifications, device status and authorized remote actions.</p></article>
           <div class="architecture-connector" aria-hidden="true">↔</div>
-          <article><span class="architecture-step">03 · CLOUD</span><div class="architecture-symbol">☁</div><h3>Planned AWS Services</h3><p>Potential device messaging, APIs, identity, event storage and operational monitoring.</p></article>
+          <article><span class="architecture-step">03 · CLOUD</span><div class="architecture-symbol">☁</div><h3>Cloud Services</h3><p>Potential device connectivity, application services, identity, event storage and operational monitoring.</p></article>
         </div>
         <p class="architecture-note">The cloud layer is planned for capabilities that benefit from connectivity. Core local functions are intended to remain useful during connectivity interruptions, with event synchronization considered where appropriate. Video is not intended to be routed through AWS as a general-purpose video server.</p>
       </div>
     </section>
     <section class="section aws-plan">
       <div class="container product-two-col">
-        <div><p class="eyebrow">CLOUD DEVELOPMENT PLAN</p><h2>Using AWS where<br><span class="gradient-text">cloud adds value.</span></h2></div>
+        <div><p class="eyebrow">CLOUD DEVELOPMENT PLAN</p><h2>Cloud infrastructure<br><span class="gradient-text">built around the product.</span></h2></div>
         <div class="product-body-copy">
-          <p>As the product progresses from concept to prototype, GuideToDone plans to evaluate AWS managed services for secure device connectivity and supporting application workloads.</p>
+          <p>As the product progresses from concept to prototype, GuideToDone plans to evaluate cloud services that support secure device connectivity and application workloads. The architecture will remain flexible and may be implemented on one or more cloud providers, depending on technical, operational and cost requirements.</p>
           <ul class="aws-service-list">
-            <li><strong>AWS IoT Core</strong><span>Potential device messaging and identity integration.</span></li>
-            <li><strong>AWS Lambda &amp; API Gateway</strong><span>Potential event processing and application APIs.</span></li>
-            <li><strong>Amazon RDS for PostgreSQL</strong><span>Potential structured application data storage.</span></li>
-            <li><strong>Amazon Cognito</strong><span>Potential user sign-in and access management.</span></li>
-            <li><strong>Amazon S3 &amp; CloudWatch</strong><span>Potential object storage, logs and operational monitoring.</span></li>
+            <li><strong>IoT Connectivity</strong><span>Secure device messaging, registration and identity integration.</span></li>
+            <li><strong>Event Processing &amp; APIs</strong><span>Backend processing, application interfaces and integrations.</span></li>
+            <li><strong>Relational Data Storage</strong><span>Structured storage for users, vehicles and application records.</span></li>
+            <li><strong>Identity &amp; Access Management</strong><span>User authentication, authorization and access controls.</span></li>
+            <li><strong>Object Storage &amp; Observability</strong><span>File storage, logs, metrics and operational monitoring.</span></li>
           </ul>
-          <p class="plan-disclaimer">These services are under consideration for the planned architecture. They should not be interpreted as currently deployed or in production.</p>
+          <p class="plan-disclaimer">These capabilities are planned and under evaluation. Specific technologies and cloud providers have not been finalized; no infrastructure is being represented as currently deployed or in production.</p>
         </div>
       </div>
     </section>
