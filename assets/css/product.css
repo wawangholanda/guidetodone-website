@@ -49,3 +49,19 @@
 /* Single visual overview for development areas */
 .development-overview-visual{width:min(100%,960px);margin:34px auto 0;overflow:hidden;border:1px solid rgba(91,196,229,.2);border-radius:16px;background:rgba(255,255,255,.02)}
 .development-overview-visual img{display:block;width:100%;height:auto}
+
+/* Connected Vehicle Guardian development roadmap */
+.product-roadmap{background:#101d2d}
+.roadmap-list{list-style:none;position:relative;display:grid;gap:16px;max-width:980px;margin:42px auto 0;padding:0}
+.roadmap-list:before{content:"";position:absolute;left:27px;top:28px;bottom:28px;width:1px;background:linear-gradient(rgba(128,223,203,.65),rgba(128,223,203,.12))}
+.roadmap-item{position:relative;display:grid;grid-template-columns:56px minmax(0,1fr);gap:20px;align-items:stretch}
+.roadmap-marker{position:relative;z-index:1;display:flex;justify-content:center;align-items:flex-start}
+.roadmap-marker span{display:grid;place-items:center;width:54px;height:54px;border:1px solid rgba(128,223,203,.28);border-radius:50%;background:#13283a;color:#80dfcb;font-size:13px;font-weight:700;letter-spacing:.5px}
+.roadmap-current .roadmap-marker span{background:rgba(128,223,203,.14);border-color:#80dfcb;box-shadow:0 0 0 5px rgba(128,223,203,.06)}
+.roadmap-card{min-width:0;padding:22px 26px;border:1px solid var(--line);border-radius:13px;background:linear-gradient(110deg,rgba(255,255,255,.045),rgba(255,255,255,.015))}
+.roadmap-card-heading{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.roadmap-card h3{font-family:var(--display);font-size:18px;line-height:1.35;margin:0 0 8px;color:#eaf1f8}
+.roadmap-card p{font-size:14px;line-height:1.75;color:#aebfd1;margin:0}
+.roadmap-status{flex:0 0 auto;padding:5px 10px;border:1px solid rgba(128,223,203,.28);border-radius:999px;color:#80dfcb;font-size:11px;font-weight:600}
+.roadmap-note{max-width:980px;margin:22px auto 0;color:#8498ad;font-size:12px;line-height:1.8}
+@media(max-width:520px){.roadmap-list{gap:12px;margin-top:30px}.roadmap-list:before{left:21px}.roadmap-item{grid-template-columns:44px minmax(0,1fr);gap:12px}.roadmap-marker span{width:42px;height:42px;font-size:11px}.roadmap-card{padding:18px}.roadmap-card-heading{align-items:flex-start;flex-direction:column;gap:6px}.roadmap-card h3{font-size:17px}.roadmap-card p{font-size:13px}}
