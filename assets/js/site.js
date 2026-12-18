@@ -20,3 +20,29 @@ if (toggle && navigation) {
 
 const year = document.querySelector("#year");
 if (year) year.textContent = new Date().getFullYear();
+
+const productDropdown = document.querySelector(".nav-dropdown");
+const productDropdownToggle = document.querySelector(".nav-dropdown-toggle");
+
+if (productDropdown && productDropdownToggle) {
+  productDropdownToggle.addEventListener("click", () => {
+    const isOpen = productDropdownToggle.getAttribute("aria-expanded") === "true";
+    productDropdownToggle.setAttribute("aria-expanded", String(!isOpen));
+    productDropdown.classList.toggle("open", !isOpen);
+  });
+
+  document.addEventListener("click", (event) => {
+    if (!productDropdown.contains(event.target)) {
+      productDropdownToggle.setAttribute("aria-expanded", "false");
+      productDropdown.classList.remove("open");
+    }
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") {
+      productDropdownToggle.setAttribute("aria-expanded", "false");
+      productDropdown.classList.remove("open");
+      productDropdownToggle.focus();
+    }
+  });
+}
