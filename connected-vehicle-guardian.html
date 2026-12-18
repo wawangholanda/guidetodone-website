@@ -32,7 +32,13 @@
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation"><span></span><span></span></button>
       <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
         <a href="index.html#solutions">What we build</a>
-        <a href="connected-vehicle-guardian.html" aria-current="page">Our product</a>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-toggle" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="products-menu">Our products <span class="dropdown-chevron" aria-hidden="true">⌄</span></button>
+          <div class="nav-dropdown-menu" id="products-menu">
+            <a href="connected-vehicle-guardian.html" aria-current="page">Connected Vehicle Guardian <span>↗</span></a>
+            <span class="dropdown-note">More products will appear here as they are introduced.</span>
+          </div>
+        </div>
         <a href="index.html#technology">Technology</a>
         <a href="index.html#about">About</a>
         <a class="nav-cta" href="mailto:hello@guidetodone.com">Let's talk <span>↗</span></a>
