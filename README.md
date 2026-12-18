@@ -1,6 +1,6 @@
 # GuideToDone Website
 
-Company website for GuideToDone — **From Guidance to Execution.**
+Company website for GuideToDone — **Turning Real-World Problems into Connected Solutions.**
 
 ## Stack
 - Static HTML, CSS and vanilla JavaScript
@@ -17,8 +17,16 @@ Company website for GuideToDone — **From Guidance to Execution.**
 
 Cloudflare Pages should publish the repository root as a static site.
 
-## Content notes
-This is an initial company-profile website. It intentionally avoids claiming customer results, certifications, partnerships, product availability or legal-company status that have not been verified. Add approved case studies, business contact details and final legal documents before using the site as the formal public company website or AWS Activate application evidence.
+## Website structure
+- `index.html` — GuideToDone company overview and product direction.
+- `connected-vehicle-guardian.html` — dedicated overview of the first product initiative.
+- `assets/css/` — shared site styles and product-page styles.
+- `sitemap.xml` and `robots.txt` — basic search-engine discovery metadata.
+
+## Product and accuracy notes
+Connected Vehicle Guardian is an early concept and development initiative. Its capabilities, hardware design, vehicle compatibility and cloud architecture remain under research and validation. AWS services described on the website are planned or under consideration, not statements that infrastructure is deployed or running in production.
+
+Do not add customer results, certifications, partnerships, product availability, launch dates, revenue or legal-company status unless independently verified and approved. Publish Privacy Policy and Terms before collecting personal data or enabling user accounts.
 
 ## Repository
 https://github.com/wawangholanda/guidetodone-website
