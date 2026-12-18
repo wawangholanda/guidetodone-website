@@ -24,7 +24,7 @@ Cloudflare Pages should publish the repository root as a static site.
 - `sitemap.xml` and `robots.txt` — basic search-engine discovery metadata.
 
 ## Product and accuracy notes
-Connected Vehicle Guardian is an early concept and development initiative. Its capabilities, hardware design, vehicle compatibility and cloud architecture remain under research and validation. AWS services described on the website are planned or under consideration, not statements that infrastructure is deployed or running in production.
+Connected Vehicle Guardian is an early concept and development initiative. Its capabilities, hardware design, vehicle compatibility and cloud architecture remain under research and validation. Cloud capabilities described on the website are planned or under consideration, not statements that infrastructure is deployed or running in production. Keep the public product website cloud-provider neutral; provider-specific service mappings belong in separate application or technical documents.
 
 Do not add customer results, certifications, partnerships, product availability, launch dates, revenue or legal-company status unless independently verified and approved. Publish Privacy Policy and Terms before collecting personal data or enabling user accounts.
 
