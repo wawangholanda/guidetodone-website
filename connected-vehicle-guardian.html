@@ -78,14 +78,14 @@
     <section class="section product-architecture">
       <div class="container">
         <div class="section-heading"><div><p class="eyebrow">PLANNED SYSTEM ARCHITECTURE</p><h2>From the vehicle<br><span class="gradient-text">to the owner's phone.</span></h2></div><p class="section-summary">The architecture is being evaluated. The diagram describes intended system roles, not deployed infrastructure.</p></div>
-        <div class="architecture-flow">
-          <article><span class="architecture-step">01 · VEHICLE</span><div class="architecture-symbol">⌁</div><h3>Hardware &amp; Sensors</h3><p>Vehicle-side controller, selected sensors, connectivity and optional camera interfaces.</p></article>
-          <div class="architecture-connector" aria-hidden="true">→</div>
-          <article><span class="architecture-step">02 · MOBILE</span><div class="architecture-symbol">▯</div><h3>Android Application</h3><p>Owner notifications, device status and authorized remote actions.</p></article>
-          <div class="architecture-connector" aria-hidden="true">↔</div>
-          <article><span class="architecture-step">03 · CLOUD</span><div class="architecture-symbol">☁</div><h3>Cloud Services</h3><p>Potential device connectivity, application services, identity, event storage and operational monitoring.</p></article>
+        <div class="architecture-flow" aria-label="Planned Connected Vehicle Guardian system flow">
+          <article><span class="architecture-step">01 · VEHICLE</span><div class="architecture-symbol" aria-hidden="true">⌁</div><h3>Vehicle Signals</h3><p>Alarm and horn activity, selected vehicle-health readings, and optional camera inputs.</p></article>
+          <article><span class="architecture-step">02 · ONBOARD</span><div class="architecture-symbol" aria-hidden="true">▣</div><h3>Hardware Controller</h3><p>Collects signals, applies local logic, manages connected modules and buffers events.</p></article>
+          <article><span class="architecture-step">03 · CONNECTIVITY</span><div class="architecture-symbol" aria-hidden="true">⌁</div><h3>Secure Connection</h3><p>Transfers relevant events and device status when a trusted network connection is available.</p></article>
+          <article><span class="architecture-step">04 · CLOUD</span><div class="architecture-symbol" aria-hidden="true">☁</div><h3>Cloud Services</h3><p>Planned identity, APIs, event processing, data storage and operational observability.</p></article>
+          <article><span class="architecture-step">05 · OWNER</span><div class="architecture-symbol" aria-hidden="true">▯</div><h3>Android App</h3><p>Owner alerts, vehicle and device status, and access-controlled remote features.</p></article>
         </div>
-        <p class="architecture-note">The cloud layer is planned for capabilities that benefit from connectivity. Core local functions are intended to remain useful during connectivity interruptions, with event synchronization considered where appropriate. Video is not intended to be routed through AWS as a general-purpose video server.</p>
+        <p class="architecture-note">This is a conceptual flow, not a finalized network design. Local vehicle-side functions are intended to remain useful during connectivity interruptions; queued events may synchronize after a connection returns. Camera access and video handling will be designed separately with owner-controlled permissions, rather than assuming that all video passes through a cloud platform.</p>
       </div>
     </section>
     <section class="section aws-plan">
