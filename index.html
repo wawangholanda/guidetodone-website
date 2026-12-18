@@ -33,7 +33,72 @@
 
   <main id="main">
     <section class="hero section" id="home">
-      <div class="hero-video-wrap" aria-hidden="true"><video class="hero-background-video" autoplay muted loop playsinline preload="none"><source src="https://preview.wbm.im/pw/medium/5eea83d24b2c731b93b62a57d5b91589.mp4" type="video/mp4"></video></div>
+      <div class="hero-tech-visual" aria-hidden="true">
+        <svg class="hero-tech-svg" viewBox="0 0 1200 620" role="presentation">
+          <defs>
+            <linearGradient id="pcbFill" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#164b68"/><stop offset=".55" stop-color="#123b59"/><stop offset="1" stop-color="#0b2946"/></linearGradient>
+            <linearGradient id="phoneFill" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#263e5d"/><stop offset="1" stop-color="#0c1c32"/></linearGradient>
+            <linearGradient id="trace" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#23d9c1"/><stop offset=".5" stop-color="#63c8ff"/><stop offset="1" stop-color="#91aaff"/></linearGradient>
+            <filter id="glow"><feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+            <filter id="softGlow"><feGaussianBlur stdDeviation="18"/></filter>
+          </defs>
+          <ellipse cx="610" cy="510" rx="490" ry="55" fill="#087acb" opacity=".12" filter="url(#softGlow)"/>
+          <g class="tech-links" fill="none" stroke="url(#trace)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M300 315 H385 Q420 315 440 285 L485 235"/>
+            <path d="M785 260 H835 Q865 260 880 235 L915 200"/>
+            <path d="M785 365 H835 Q870 365 895 390 L930 415"/>
+            <path d="M310 385 H380 Q420 385 445 420 L475 445"/>
+          </g>
+          <g class="data-pulses" fill="#7df6df" filter="url(#glow)"><circle r="6"><animateMotion dur="3.8s" repeatCount="indefinite" path="M300 315 H385 Q420 315 440 285 L485 235"/></circle><circle r="5"><animateMotion dur="4.4s" begin="-2s" repeatCount="indefinite" path="M785 260 H835 Q865 260 880 235 L915 200"/></circle><circle r="5"><animateMotion dur="4s" begin="-1s" repeatCount="indefinite" path="M785 365 H835 Q870 365 895 390 L930 415"/></circle></g>
+          <g class="phone-device" transform="translate(145 175)">
+            <rect x="0" y="0" width="174" height="310" rx="27" fill="#071321" stroke="#8ab9df" stroke-width="3"/>
+            <rect x="9" y="10" width="156" height="290" rx="20" fill="url(#phoneFill)" stroke="#426b8e"/>
+            <rect x="59" y="17" width="56" height="7" rx="4" fill="#6b849d"/>
+            <circle cx="87" cy="54" r="20" fill="#123f57" stroke="#38dfc0" stroke-width="2"/>
+            <path d="M78 54 l7 7 13 -16" fill="none" stroke="#7df6df" stroke-width="3" stroke-linecap="round"/>
+            <text x="87" y="91" fill="#eaf6ff" font-size="13" text-anchor="middle" font-family="Arial" font-weight="700">DEVICE ONLINE</text>
+            <rect x="24" y="112" width="126" height="54" rx="9" fill="#17344e" stroke="#2d6682"/>
+            <circle cx="43" cy="139" r="9" fill="#27cba9"/><path d="M39 139h8m-4 -4v8" stroke="#062d31" stroke-width="2"/>
+            <rect x="60" y="130" width="68" height="5" rx="2" fill="#a8c8de"/><rect x="60" y="141" width="48" height="4" rx="2" fill="#587b98"/>
+            <rect x="24" y="178" width="126" height="54" rx="9" fill="#17344e" stroke="#2d6682"/>
+            <path d="M37 204 q10 -15 20 0 q-10 15 -20 0" fill="none" stroke="#70c9ff" stroke-width="2"/>
+            <rect x="66" y="195" width="63" height="5" rx="2" fill="#a8c8de"/><rect x="66" y="206" width="43" height="4" rx="2" fill="#587b98"/>
+            <rect x="24" y="245" width="126" height="35" rx="8" fill="#0d5e66"/><text x="87" y="267" fill="#9effe8" font-size="10" text-anchor="middle" font-family="Arial">LIVE CONNECTED</text>
+          </g>
+          <g class="pcb-board" transform="translate(420 205)">
+            <path d="M35 0 H330 L365 35 V235 L330 270 H0 V35 Z" fill="url(#pcbFill)" stroke="#65d9cf" stroke-width="2.5"/>
+            <path d="M35 15 H323 L350 42 V224 L320 255 H15 V42 Z" fill="none" stroke="#2e91a5" stroke-width="1.5" opacity=".8"/>
+            <g fill="none" stroke="#43cdbd" stroke-width="3" opacity=".8">
+              <path d="M20 70 H85 V95 H125 M20 190 H75 V165 H125 M240 20 V65 H275 V90 H340 M240 250 V210 H300 V180 H350"/>
+              <path d="M35 125 H95 M265 125 H330 M180 15 V55 M180 215 V255"/>
+            </g>
+            <g fill="#c3a96b" stroke="#ffe2a0" stroke-width="1">
+              <rect x="76" y="47" width="22" height="14" rx="2"/><rect x="286" y="198" width="23" height="14" rx="2"/>
+              <rect x="43" y="150" width="18" height="12" rx="2"/><rect x="300" y="50" width="18" height="12" rx="2"/>
+            </g>
+            <rect x="125" y="72" width="112" height="112" rx="8" fill="#111e2d" stroke="#a2c6d7" stroke-width="3"/>
+            <rect x="137" y="84" width="88" height="88" rx="4" fill="#1d3549" stroke="#4f839a"/>
+            <text x="181" y="124" fill="#a7f5e7" font-size="15" text-anchor="middle" font-family="Arial" font-weight="700">GTD</text>
+            <text x="181" y="145" fill="#7ea7bd" font-size="8" text-anchor="middle" font-family="Arial">CONTROLLER</text>
+            <g stroke="#d3b36c" stroke-width="3">
+              <path d="M143 65v-10 M157 65v-10 M171 65v-10 M185 65v-10 M199 65v-10 M213 65v-10 M143 191v10 M157 191v10 M171 191v10 M185 191v10 M199 191v10 M213 191v10"/>
+              <path d="M116 95h-10 M116 110h-10 M116 125h-10 M116 140h-10 M116 155h-10 M246 95h10 M246 110h10 M246 125h10 M246 140h10 M246 155h10"/>
+            </g>
+            <g fill="#101d2b" stroke="#a8c4d1" stroke-width="2">
+              <rect x="45" y="87" width="42" height="35" rx="4"/><rect x="275" y="95" width="42" height="35" rx="4"/>
+              <rect x="65" y="195" width="54" height="25" rx="4"/><rect x="255" y="155" width="55" height="26" rx="4"/>
+            </g>
+            <g fill="#79e7d1"><circle cx="29" cy="35" r="4"/><circle cx="335" cy="35" r="4"/><circle cx="29" cy="235" r="4"/><circle cx="335" cy="235" r="4"/></g>
+            <g fill="#e2c47c"><rect x="135" y="25" width="12" height="18" rx="2"/><rect x="220" y="220" width="12" height="18" rx="2"/></g>
+          </g>
+          <g class="cloud-object" transform="translate(865 115)">
+            <path d="M58 145 C20 145 8 119 8 96 C8 69 29 49 56 49 C66 16 94 0 124 0 C162 0 189 27 193 62 C222 64 243 84 243 111 C243 132 226 145 204 145 Z" fill="#183b5b" stroke="#8ebcff" stroke-width="3"/>
+            <path d="M74 104 H177 M125 72 V132 M106 91 L125 72 L144 91" fill="none" stroke="#7ce8dc" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+            <text x="125" y="171" fill="#cde6ff" font-size="15" text-anchor="middle" font-family="Arial" letter-spacing="3">CLOUD</text>
+          </g>
+          <g class="circuit-sparks" fill="#8cf7e2" filter="url(#glow)"><circle cx="390" cy="315" r="4"/><circle cx="820" cy="260" r="4"/><circle cx="835" cy="365" r="4"/></g>
+        </svg>
+      </div>
       <div class="hero-glow"></div>
       <div class="container hero-grid">
         <div class="hero-copy">
