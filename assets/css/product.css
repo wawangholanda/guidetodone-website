@@ -18,7 +18,7 @@
 .architecture-flow p{font-size:13px;line-height:1.8;color:#9eafc2;margin:0}
 .architecture-flow{display:grid;grid-template-columns:1fr;gap:22px;margin-top:38px;align-items:stretch}
 .architecture-flow article{position:relative;display:grid;grid-template-columns:190px minmax(0,1fr);align-items:center;gap:30px;min-width:0;padding:24px 30px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(110deg,rgba(255,255,255,.045),rgba(255,255,255,.015))}
-.architecture-flow article:not(:last-child):after{content:"↓";position:absolute;left:50%;bottom:-24px;z-index:1;transform:translate(-50%,50%);color:#80dfcb;font-size:20px;line-height:1}
+.architecture-flow article:not(:last-child):after{content:"↓";position:absolute;left:50%;bottom:-18px;z-index:1;transform:translate(-50%,50%);color:#80dfcb;font-size:20px;line-height:1}
 .architecture-stage-identity{display:flex;align-items:center;gap:18px;min-width:0}
 .architecture-symbol{display:grid;place-items:center;width:48px;height:48px;flex:0 0 48px;margin:0;border:1px solid rgba(128,223,203,.22);border-radius:12px;background:rgba(128,223,203,.07);font-size:25px;color:#80dfcb}
 .architecture-stage-copy{min-width:0}
