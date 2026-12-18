@@ -550,3 +550,48 @@
   .hero-background-video{display:none!important}
   .hero{background:#07172b!important}
 }
+
+
+/* Animated hero illustration: smartphone + physical PCB + cloud */
+.hero-tech-visual{
+  position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none;
+  display:flex;align-items:flex-end;justify-content:center;
+  opacity:.88;
+}
+.hero-tech-svg{
+  display:block;width:min(100%,1500px);height:88%;max-height:690px;
+  overflow:visible;opacity:.86;
+  transform:translateY(5%);
+}
+.hero-tech-svg .phone-device{transform-box:fill-box;transform-origin:center;animation:deviceFloat 6s ease-in-out infinite}
+.hero-tech-svg .pcb-board{transform-box:fill-box;transform-origin:center;animation:boardFloat 7s ease-in-out infinite}
+.hero-tech-svg .cloud-object{transform-box:fill-box;transform-origin:center;animation:cloudFloat 5.5s ease-in-out infinite}
+.hero-tech-svg .tech-links path{stroke-dasharray:12 13;animation:dataFlow 2.8s linear infinite}
+.hero-tech-svg .tech-links path:nth-child(2){animation-delay:-.9s}
+.hero-tech-svg .tech-links path:nth-child(3){animation-delay:-1.7s}
+.hero-tech-svg .circuit-sparks circle{animation:sparkPulse 2s ease-in-out infinite alternate}
+.hero-tech-svg .circuit-sparks circle:nth-child(2){animation-delay:-.7s}
+.hero-tech-svg .circuit-sparks circle:nth-child(3){animation-delay:-1.3s}
+@keyframes deviceFloat{0%,100%{translate:0 0}50%{translate:0 -10px}}
+@keyframes boardFloat{0%,100%{translate:0 0}50%{translate:0 6px}}
+@keyframes cloudFloat{0%,100%{translate:0 0}50%{translate:0 -12px}}
+@keyframes dataFlow{to{stroke-dashoffset:-50}}
+@keyframes sparkPulse{from{opacity:.35}to{opacity:1}}
+.hero::after{
+  background:
+    linear-gradient(90deg,rgba(5,16,32,.72) 0%,rgba(5,18,36,.24) 50%,rgba(5,16,32,.62) 100%),
+    linear-gradient(0deg,rgba(5,15,29,.20),rgba(5,15,29,.18) 48%,rgba(5,15,29,.25));
+}
+@media(max-width:800px){
+  .hero-tech-visual{opacity:.58;align-items:flex-end}
+  .hero-tech-svg{width:145%;height:58%;max-height:none;max-width:none;transform:translateY(3%)}
+  .hero::after{background:linear-gradient(180deg,rgba(5,16,32,.50),rgba(5,16,32,.18) 48%,rgba(5,15,29,.38))}
+}
+@media(max-width:600px){
+  .hero-tech-visual{opacity:.48}
+  .hero-tech-svg{width:190%;height:49%;transform:translateY(2%)}
+}
+@media(prefers-reduced-motion:reduce){
+  .hero-tech-svg *{animation:none!important}
+  .hero-tech-svg animateMotion{display:none}
+}
