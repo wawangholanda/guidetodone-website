@@ -65,3 +65,15 @@
 .roadmap-status{flex:0 0 auto;padding:5px 10px;border:1px solid rgba(128,223,203,.28);border-radius:999px;color:#80dfcb;font-size:11px;font-weight:600}
 .roadmap-note{max-width:980px;margin:22px auto 0;color:#8498ad;font-size:12px;line-height:1.8}
 @media(max-width:520px){.roadmap-list{gap:12px;margin-top:30px}.roadmap-list:before{left:21px}.roadmap-item{grid-template-columns:44px minmax(0,1fr);gap:12px}.roadmap-marker span{width:42px;height:42px;font-size:11px}.roadmap-card{padding:18px}.roadmap-card-heading{align-items:flex-start;flex-direction:column;gap:6px}.roadmap-card h3{font-size:17px}.roadmap-card p{font-size:13px}}
+
+/* Connected Vehicle Guardian product vision */
+.product-vision-section{background:#0b1524}
+.product-vision-intro{max-width:820px;margin:0 auto;text-align:center}
+.product-vision-intro h2{font-family:var(--display);font-size:clamp(32px,4.4vw,50px);line-height:1.12;letter-spacing:-.045em;margin:14px 0 20px}
+.product-vision-intro>p:last-child{max-width:760px;margin:0 auto;color:#b3c3d4;font-size:15px;line-height:1.9}
+.product-vision-principles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:42px}
+.product-vision-principles article{padding:26px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(145deg,rgba(255,255,255,.045),rgba(255,255,255,.012))}
+.vision-index{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border:1px solid rgba(128,223,203,.28);border-radius:10px;color:#80dfcb;font-size:11px;font-weight:700}
+.product-vision-principles h3{font-family:var(--display);font-size:18px;margin:20px 0 10px;color:#eaf1f8}
+.product-vision-principles p{margin:0;color:#aebfd1;font-size:13px;line-height:1.8}
+@media(max-width:800px){.product-vision-principles{grid-template-columns:1fr;gap:12px;margin-top:30px}.product-vision-principles article{padding:22px}.product-vision-principles h3{margin-top:14px}}
