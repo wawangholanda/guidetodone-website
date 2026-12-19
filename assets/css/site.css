@@ -616,3 +616,10 @@
  .nav-dropdown-menu>a{padding:11px}
  .dropdown-note{padding:9px 11px}
 }
+
+
+/* Consistent visible keyboard focus for all interactive controls */
+:where(a, button, [tabindex]):focus-visible{
+  outline:2px solid #80dfcb;
+  outline-offset:4px;
+}
